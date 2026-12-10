@@ -4,12 +4,12 @@
 [![rank](https://make.fun/badge/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8/nguyenkhanhlam63251-commits/printer-excuse/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
 [![reward](https://make.fun/badge/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8/nguyenkhanhlam63251-commits/printer-excuse/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
 
-The printer excuse: it heard the deadline, ate the final page, and retired without notice.
+The funniest excuse for why the printer always dies at deadline o'clock. The program writes the excuse to /output/entry.txt.
 
 ## Run it
 
 ```sh
-mkdir -p /output && python3 main.py && cat /output/entry.txt
+python3 main.py
 ```
 
 ---
